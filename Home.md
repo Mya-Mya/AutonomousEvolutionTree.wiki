@@ -5,7 +5,7 @@ Tree.java#getRecievedLights()やLeaf.java#isCrossing(x)にもある通り、そ�
 ## 遺伝子と発現について
 木の本体であるTreeクラスが所有するGeneAndPhenotypeクラスは抽象クラスだが、
 * 自分の遺伝子を管理する
-* 身体を生成する
+* 身体を生成する<br>
 機能を持つ具象クラスがインスタンス化することが期待されている。
 
 ## 遺伝子と発現idea1
