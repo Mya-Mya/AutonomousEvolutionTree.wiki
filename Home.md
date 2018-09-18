@@ -6,7 +6,7 @@ Tree.java#getRecievedLights()やLeaf.java#isCrossing(x)にもある通り、そ�
 木の本体であるTreeクラスが所有するGeneAndPhenotypeクラスは抽象クラスだが、
 * 自分の遺伝子を管理する
 * 身体を生成する<br>
-内容が書かれた具象クラスが使われることが期待されている。デザインパターンのTemplateMethodに似ている。
+内容が書かれた具象クラスが使われることが期待されている。デザインパターンのTemplateMethod, Commandに似ている。
 
 ## 遺伝子と発現idea1
 遺伝子数：3<br>
